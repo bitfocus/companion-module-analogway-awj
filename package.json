@@ -41,7 +41,7 @@
 		"got": "13",
 		"ky": "^1.2.3",
 		"urijs": "^1.19.11",
-		"ws": "^8.21.0"
+		"ws": "^8.23.0"
 	},
 	"devDependencies": {
 		"@companion-module/tools": "^2.8.0",
